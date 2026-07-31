@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.2.0] — 2026-07-31
+
+### Changed
+
+* Requires `localize ~> 1.0`. The previous requirement of `~> 0.37` excluded Localize 1.0.
+
 ## [v0.1.0] — initial release
 
 Extracted from `localize_inputs` 0.3 as the shared base for the split. Carries:

@@ -1,7 +1,7 @@
 defmodule Localize.Inputs.Core.MixProject do
   use Mix.Project
 
-  @version "0.1.0"
+  @version "0.2.0"
   @source_url "https://github.com/elixir-localize/localize_inputs_core"
 
   def project do
@@ -68,9 +68,10 @@ defmodule Localize.Inputs.Core.MixProject do
 
   defp deps do
     [
-      {:localize, "~> 0.37"},
+      {:localize, "~> 1.0"},
       {:gettext, "~> 1.0", optional: true},
       {:ex_doc, "~> 0.30", only: [:dev, :release], runtime: false},
+      {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
       {:dialyxir, "~> 1.4", only: :dev, runtime: false}
     ] ++ maybe_json_polyfill()
   end
