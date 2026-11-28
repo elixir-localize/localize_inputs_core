@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.3.0] — Unreleased
+
+### Added
+
+* `Localize.Inputs.Field` — resolves an input's name, id and value from either `:form` and `:field` or a bare `:name` and `:value`, so the input components work outside a changeset. `suffixed_name/2` derives companion names such as `created_at_from`.
+
 ## [v0.2.0] — 2026-07-31
 
 ### Changed

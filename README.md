@@ -17,7 +17,7 @@ This package carries the bits all three depend on:
 ```elixir
 def deps do
   [
-    {:localize_inputs_core, "~> 0.2"}
+    {:localize_inputs_core, "~> 0.3"}
   ]
 end
 ```

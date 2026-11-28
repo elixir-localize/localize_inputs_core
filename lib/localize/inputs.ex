@@ -24,6 +24,11 @@ defmodule Localize.Inputs do
   * `Localize.Inputs.ValidationError` — the shared validation
     error exception every validator returns.
 
+  * `Localize.Inputs.Field` — resolves the name, id and value
+    an input renders from either a form field or a bare name
+    and value, so every component supports both modes the same
+    way.
+
   * `Localize.Inputs.Gettext` — the Localize-interpolated
     Gettext backend used for the libraries' UI strings (button
     labels, ARIA labels, hint text).
