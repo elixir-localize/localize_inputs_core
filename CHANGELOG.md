@@ -6,6 +6,12 @@
 
 * `Localize.Inputs.Field` — resolves an input's name, id and value from either `:form` and `:field` or a bare `:name` and `:value`, so the input components work outside a changeset. `suffixed_name/2` derives companion names such as `created_at_from`.
 
+* `Localize.Inputs.Locale.resolve/1` — validates a component's `:locale` once with `Localize.validate_locale/1`, resolving `nil` to the current locale and an invalid locale to `en`.
+
+### Changed
+
+* Requires `localize ~> 1.12`.
+
 ## [v0.2.0] — 2026-07-31
 
 ### Changed

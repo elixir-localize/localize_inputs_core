@@ -68,7 +68,7 @@ defmodule Localize.Inputs.Core.MixProject do
 
   defp deps do
     [
-      {:localize, "~> 1.0"},
+      {:localize, "~> 1.12"},
       {:gettext, "~> 1.0", optional: true},
       {:phoenix_html, "~> 4.0", only: :test},
       {:ex_doc, "~> 0.30", only: [:dev, :release], runtime: false},

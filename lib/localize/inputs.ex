@@ -29,6 +29,10 @@ defmodule Localize.Inputs do
     and value, so every component supports both modes the same
     way.
 
+  * `Localize.Inputs.Locale` — validates a component's
+    `:locale` once, falling back to `en`, so every lookup,
+    format and hook attribute takes the validated tag.
+
   * `Localize.Inputs.Gettext` — the Localize-interpolated
     Gettext backend used for the libraries' UI strings (button
     labels, ARIA labels, hint text).
