@@ -1,19 +1,23 @@
 if Code.ensure_loaded?(Gettext.Backend) do
   defmodule Localize.Inputs.Gettext do
     @moduledoc """
-    Gettext backend for `localize_inputs` UI strings.
+    Gettext backend for the Localize.Inputs family's UI strings.
 
-    Hosts the small message catalog used by the unit picker
-    (section headings, search placeholder, etc.). The catalog
-    lives in `priv/gettext/`. Activated only when the host
-    project depends on `:gettext`; the components module gates
-    its `use Localize.Message.Sigils` call on this backend being
-    available.
+    `localize_number_inputs` and `localize_datetime_inputs` look
+    their button labels, ARIA labels and picker headings up
+    through this backend with the `~t` sigil
+    (`use Localize.Message.Sigils, backend: Localize.Inputs.Gettext`).
+    The catalog lives in this package's `priv/gettext/`.
 
-    Uses `Localize.Gettext.Interpolation` so all messages can use
-    MF2 (MessageFormat 2) syntax for placeholders, plural/select
-    selectors, and inline markup — consistent with the rest of
-    the Localize ecosystem.
+    The backend is defined only when the host project depends on
+    `:gettext`, and so are the sibling libraries' components,
+    which need it.
+
+    It uses `Localize.Gettext.Interpolation`, so every message is
+    MF2 (MessageFormat 2): placeholders, plural and select
+    selectors, and inline markup are formatted in the current
+    Localize locale, as in the rest of the Localize ecosystem.
+
     """
     use Gettext.Backend,
       otp_app: :localize_inputs_core,

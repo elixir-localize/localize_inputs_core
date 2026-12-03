@@ -35,11 +35,14 @@ defmodule Localize.Inputs.Locale do
 
   ### Examples
 
-      iex> Localize.Inputs.Locale.resolve("pt_BR") |> to_string()
+      iex> language_tag = Localize.Inputs.Locale.resolve("pt_BR")
+      iex> Localize.LanguageTag.to_string(language_tag)
       "pt-BR"
+      iex> language_tag.matched_locale_id
+      :pt
 
-      iex> Localize.Inputs.Locale.resolve("xx-ZZ") |> to_string()
-      "en"
+      iex> Localize.Inputs.Locale.resolve("xx-ZZ").matched_locale_id
+      :en
 
   """
   @spec resolve(Localize.LanguageTag.t() | String.t() | atom() | nil) ::

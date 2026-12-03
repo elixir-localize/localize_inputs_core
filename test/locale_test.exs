@@ -15,7 +15,8 @@ defmodule Localize.Inputs.LocaleTest do
   end
 
   test "an atom and a string resolve to the same tag" do
-    assert to_string(Locale.resolve(:"en-AU")) == to_string(Locale.resolve("en_AU"))
+    assert Locale.resolve(:"en-AU").resolved_locale_id ==
+             Locale.resolve("en_AU").resolved_locale_id
   end
 
   test "bad input resolves to en rather than raising" do

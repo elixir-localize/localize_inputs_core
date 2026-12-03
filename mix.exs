@@ -36,8 +36,8 @@ defmodule Localize.Inputs.Core.MixProject do
 
   defp description do
     "Shared base for the Localize.Inputs family — `localize_number_inputs` and " <>
-      "`localize_datetime_inputs` both depend on this. Carries the shared exception types, " <>
-      "Gettext backend, CSS variable tokens, and JS bootstrap helpers."
+      "`localize_datetime_inputs` both depend on this. Carries the shared validation exception, " <>
+      "field and locale resolution, Gettext backend, and CSS variable tokens."
   end
 
   defp package do
@@ -45,7 +45,7 @@ defmodule Localize.Inputs.Core.MixProject do
       maintainers: ["Kip Cole"],
       licenses: ["Apache-2.0"],
       links: links(),
-      files: ~w(lib priv mix.exs README.md CHANGELOG.md LICENSE.md)
+      files: ~w(lib priv mix.exs README.md CHANGELOG.md LICENSE*)
     ]
   end
 
@@ -62,7 +62,17 @@ defmodule Localize.Inputs.Core.MixProject do
       source_ref: "v#{@version}",
       main: "readme",
       extras: ["README.md", "CHANGELOG.md", "LICENSE.md"],
-      formatters: ["html", "markdown"]
+      formatters: ["html", "markdown"],
+      groups_for_modules: [
+        "Inputs support": [
+          Localize.Inputs.Field,
+          Localize.Inputs.Locale,
+          Localize.Inputs.Gettext
+        ],
+        Exceptions: [
+          Localize.Inputs.ValidationError
+        ]
+      ]
     ]
   end
 
@@ -85,6 +95,11 @@ defmodule Localize.Inputs.Core.MixProject do
     end
   end
 
-  defp elixirc_paths(:test), do: ["lib", "test/support"]
-  defp elixirc_paths(_), do: ["lib"]
+  defp elixirc_paths(:test) do
+    ["lib", "test/support"]
+  end
+
+  defp elixirc_paths(_) do
+    ["lib"]
+  end
 end

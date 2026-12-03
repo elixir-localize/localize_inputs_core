@@ -60,8 +60,8 @@ defmodule Localize.Inputs.FieldTest do
     end
 
     test "non-string names answer nil" do
-      assert Field.suffixed_name(:a, "_x") == nil
-      assert Field.id_from_name(nil) == nil
+      assert is_nil(Field.suffixed_name(:a, "_x"))
+      assert is_nil(Field.id_from_name(nil))
     end
 
     test "ids replace every unsafe run" do
