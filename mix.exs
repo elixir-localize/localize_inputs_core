@@ -79,7 +79,8 @@ defmodule Localize.Inputs.Core.MixProject do
   defp deps do
     [
       {:localize, "~> 1.12"},
-      {:gettext, "~> 1.0", optional: true},
+      # Not optional: Localize requires it, so every application has it.
+      {:gettext, "~> 1.0"},
       {:phoenix_html, "~> 4.0", only: :test},
       {:ex_doc, "~> 0.30", only: [:dev, :release], runtime: false},
       {:credo, "~> 1.7", only: [:dev, :test], runtime: false},
