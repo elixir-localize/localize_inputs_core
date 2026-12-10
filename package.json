@@ -1,0 +1,17 @@
+{
+  "name": "localize_inputs_core",
+  "version": "0.3.0",
+  "description": "The --li-* theme tokens shared by the Localize input components.",
+  "license": "Apache-2.0",
+  "style": "./priv/static/localize_inputs_core.css",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/elixir-localize/localize_inputs_core.git"
+  },
+  "files": [
+    "README.md",
+    "LICENSE.md",
+    "package.json",
+    "priv/static/localize_inputs_core.css"
+  ]
+}

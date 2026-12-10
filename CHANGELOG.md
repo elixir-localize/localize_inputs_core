@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.3.1] — Unreleased
+
+### Added
+
+* A `package.json`, shipped in the Hex package, whose `style` entry names the theme stylesheet, matching the other input libraries.
+
 ## [v0.3.0] — 2026-12-07
 
 ### Added
