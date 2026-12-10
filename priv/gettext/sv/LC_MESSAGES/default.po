@@ -10,37 +10,67 @@ msgid ""
 msgstr ""
 "Language: sv\n"
 
-#: lib/localize/inputs/components.ex:553
+#: localize_number_inputs/lib/localize/inputs/number/components.ex:1471
 #, elixir-autogen, icu-format
 msgid "All units"
 msgstr "Alla enheter"
 
-#: lib/localize/inputs/components.ex:552
+#: localize_number_inputs/lib/localize/inputs/number/components.ex:1470
 #, elixir-autogen, icu-format
 msgid "Preferred"
 msgstr "Föredragna"
 
-#: lib/localize/inputs/components.ex:421
+#: localize_number_inputs/lib/localize/inputs/number/components.ex:1201
 #, elixir-autogen, icu-format
 msgid "Choose unit"
 msgstr "Välj enhet"
 
-#: lib/localize/inputs/components.ex:436
+#: localize_number_inputs/lib/localize/inputs/number/components.ex:1216
 #, elixir-autogen, icu-format
 msgid "Close unit picker"
 msgstr "Stäng enhetsväljare"
 
-#: lib/localize/inputs/components.ex:430
+#: localize_number_inputs/lib/localize/inputs/number/components.ex:1210
 #, elixir-autogen, icu-format
 msgid "Filter units"
 msgstr "Filtrera enheter"
 
-#: lib/localize/inputs/components.ex:459
+#: localize_number_inputs/lib/localize/inputs/number/components.ex:1239
 #, elixir-autogen, icu-format
 msgid "No matches"
 msgstr "Inga träffar"
 
-#: lib/localize/inputs/components.ex:429
+#: localize_number_inputs/lib/localize/inputs/number/components.ex:1209
 #, elixir-autogen, icu-format
 msgid "Search unit name or code…"
 msgstr "Sök efter enhetsnamn eller -kod…"
+
+#: localize_datetime_inputs/lib/localize/inputs/date/components.ex:263 localize_datetime_inputs/lib/localize/inputs/date/components.ex:567 localize_datetime_inputs/lib/localize/inputs/date/components/date_picker_live.ex:221
+#, elixir-autogen, icu-format
+msgid "Open calendar"
+msgstr "Öppna kalender"
+
+#: localize_datetime_inputs/lib/localize/inputs/date/components.ex:284 localize_datetime_inputs/lib/localize/inputs/date/components/date_picker_live.ex:229
+#, elixir-autogen, icu-format
+msgid "Choose date"
+msgstr "Välj datum"
+
+#: localize_datetime_inputs/lib/localize/inputs/date/components.ex:588
+#, elixir-autogen, icu-format
+msgid "Choose date range"
+msgstr "Välj datumintervall"
+
+#: localize_datetime_inputs/lib/localize/inputs/date/components.ex:292 localize_datetime_inputs/lib/localize/inputs/date/components.ex:592 localize_datetime_inputs/lib/localize/inputs/date/components/date_picker_live.ex:237
+#, elixir-autogen, icu-format
+msgid "Previous month"
+msgstr "Föregående månad"
+
+#: localize_datetime_inputs/lib/localize/inputs/date/components.ex:299 localize_datetime_inputs/lib/localize/inputs/date/components.ex:594 localize_datetime_inputs/lib/localize/inputs/date/components/date_picker_live.ex:245
+#, elixir-autogen, icu-format
+msgid "Next month"
+msgstr "Nästa månad"
+
+#: localize_datetime_inputs/lib/localize/inputs/date/components.ex:305 localize_datetime_inputs/lib/localize/inputs/date/components.ex:595 localize_datetime_inputs/lib/localize/inputs/date/components/date_picker_live.ex:252
+#, elixir-autogen, icu-format
+msgid "Close calendar"
+msgstr "Stäng kalender"

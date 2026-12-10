@@ -1,10 +1,12 @@
 # Changelog
 
-## [v0.3.1] — Unreleased
+## [v0.3.1] — 2026-12-10
 
 ### Added
 
 * A `package.json`, shipped in the Hex package, whose `style` entry names the theme stylesheet, matching the other input libraries.
+
+* Translations of the six date picker labels of `localize_datetime_inputs` ("Open calendar" to "Close calendar") in the 13 shipped locales.
 
 ## [v0.3.0] — 2026-12-07
 

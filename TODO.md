@@ -4,10 +4,12 @@ Work on the shared base of the Localize.Inputs family. Items 32 and 33 come from
 
 ## Open
 
-* [ ] **Date component strings in the catalog** — the six `~t` strings of `localize_datetime_inputs` ("Open calendar", "Choose date", "Choose date range", "Previous month", "Next month", "Close calendar") are not in `priv/gettext`, so they render in English in every locale; add them with translations for the 14 shipped locales, and refresh the `.pot` references, which still name `lib/localize/inputs/components.ex` from before the split.
+* [ ] **Labels follow no locale** — the components look their labels up through `Localize.Inputs.Gettext`, whose Gettext locale nothing in the family sets, so they render in English unless the host calls `Gettext.put_locale(Localize.Inputs.Gettext, ...)`, which no README mentions; the component's `:locale` is ignored for labels.
 
 ## Done
 
-* [x] **Shared locale resolution** — `Localize.Inputs.Locale.resolve/1` validates a component's `:locale` once, with `en` as the fallback; the date and number inputs use it. 2026-11-30, unreleased.
+* [x] **Date component strings in the catalog** — the six date picker labels are in `priv/gettext` with translations for the 13 shipped locales, and the references name the sibling package files. 2026-12-10, v0.3.1.
 
-* [x] **Name and value mode** — bare `:name`, `:id` and `:value` in place of `:form` and `:field`, through `Localize.Inputs.Field` in `localize_inputs_core`. 2026-11-28, unreleased.
+* [x] **Shared locale resolution** — `Localize.Inputs.Locale.resolve/1` validates a component's `:locale` once, with `en` as the fallback; the date and number inputs use it. 2026-11-30, v0.3.0.
+
+* [x] **Name and value mode** — bare `:name`, `:id` and `:value` in place of `:form` and `:field`, through `Localize.Inputs.Field` in `localize_inputs_core`. 2026-11-28, v0.3.0.

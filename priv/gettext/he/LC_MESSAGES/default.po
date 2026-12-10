@@ -10,37 +10,67 @@ msgid ""
 msgstr ""
 "Language: he\n"
 
-#: lib/localize/inputs/components.ex:553
+#: localize_number_inputs/lib/localize/inputs/number/components.ex:1471
 #, elixir-autogen, icu-format
 msgid "All units"
 msgstr "כל היחידות"
 
-#: lib/localize/inputs/components.ex:552
+#: localize_number_inputs/lib/localize/inputs/number/components.ex:1470
 #, elixir-autogen, icu-format
 msgid "Preferred"
 msgstr "מועדפות"
 
-#: lib/localize/inputs/components.ex:421
+#: localize_number_inputs/lib/localize/inputs/number/components.ex:1201
 #, elixir-autogen, icu-format
 msgid "Choose unit"
 msgstr "בחר יחידה"
 
-#: lib/localize/inputs/components.ex:436
+#: localize_number_inputs/lib/localize/inputs/number/components.ex:1216
 #, elixir-autogen, icu-format
 msgid "Close unit picker"
 msgstr "סגור בורר יחידה"
 
-#: lib/localize/inputs/components.ex:430
+#: localize_number_inputs/lib/localize/inputs/number/components.ex:1210
 #, elixir-autogen, icu-format
 msgid "Filter units"
 msgstr "סינון יחידות"
 
-#: lib/localize/inputs/components.ex:459
+#: localize_number_inputs/lib/localize/inputs/number/components.ex:1239
 #, elixir-autogen, icu-format
 msgid "No matches"
 msgstr "אין תוצאות"
 
-#: lib/localize/inputs/components.ex:429
+#: localize_number_inputs/lib/localize/inputs/number/components.ex:1209
 #, elixir-autogen, icu-format
 msgid "Search unit name or code…"
 msgstr "חיפוש שם או קוד של יחידה…"
+
+#: localize_datetime_inputs/lib/localize/inputs/date/components.ex:263 localize_datetime_inputs/lib/localize/inputs/date/components.ex:567 localize_datetime_inputs/lib/localize/inputs/date/components/date_picker_live.ex:221
+#, elixir-autogen, icu-format
+msgid "Open calendar"
+msgstr "פתח לוח שנה"
+
+#: localize_datetime_inputs/lib/localize/inputs/date/components.ex:284 localize_datetime_inputs/lib/localize/inputs/date/components/date_picker_live.ex:229
+#, elixir-autogen, icu-format
+msgid "Choose date"
+msgstr "בחר תאריך"
+
+#: localize_datetime_inputs/lib/localize/inputs/date/components.ex:588
+#, elixir-autogen, icu-format
+msgid "Choose date range"
+msgstr "בחר טווח תאריכים"
+
+#: localize_datetime_inputs/lib/localize/inputs/date/components.ex:292 localize_datetime_inputs/lib/localize/inputs/date/components.ex:592 localize_datetime_inputs/lib/localize/inputs/date/components/date_picker_live.ex:237
+#, elixir-autogen, icu-format
+msgid "Previous month"
+msgstr "החודש הקודם"
+
+#: localize_datetime_inputs/lib/localize/inputs/date/components.ex:299 localize_datetime_inputs/lib/localize/inputs/date/components.ex:594 localize_datetime_inputs/lib/localize/inputs/date/components/date_picker_live.ex:245
+#, elixir-autogen, icu-format
+msgid "Next month"
+msgstr "החודש הבא"
+
+#: localize_datetime_inputs/lib/localize/inputs/date/components.ex:305 localize_datetime_inputs/lib/localize/inputs/date/components.ex:595 localize_datetime_inputs/lib/localize/inputs/date/components/date_picker_live.ex:252
+#, elixir-autogen, icu-format
+msgid "Close calendar"
+msgstr "סגור לוח שנה"

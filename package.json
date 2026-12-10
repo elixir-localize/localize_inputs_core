@@ -1,6 +1,6 @@
 {
   "name": "localize_inputs_core",
-  "version": "0.3.0",
+  "version": "0.3.1",
   "description": "The --li-* theme tokens shared by the Localize input components.",
   "license": "Apache-2.0",
   "style": "./priv/static/localize_inputs_core.css",

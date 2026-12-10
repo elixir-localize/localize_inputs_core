@@ -70,4 +70,4 @@ The full documentation is on [HexDocs](https://hexdocs.pm/localize_inputs_core).
 
 ## License
 
-Apache License 2.0; see [LICENSE.md](https://github.com/elixir-localize/localize_inputs_core/blob/v0.3.0/LICENSE.md).
+Apache License 2.0; see [LICENSE.md](https://github.com/elixir-localize/localize_inputs_core/blob/v0.3.1/LICENSE.md).
