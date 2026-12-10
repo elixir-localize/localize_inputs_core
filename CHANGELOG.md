@@ -8,6 +8,8 @@
 
 * Translations of the six date picker labels of `localize_datetime_inputs` ("Open calendar" to "Close calendar") in the 13 shipped locales.
 
+* `Localize.Inputs.Locale.with_gettext_locale/2` — runs a function with `Localize.Inputs.Gettext` in the Gettext locale nearest a component's `:locale`, so the family's labels follow the component rather than the process's Gettext locale.
+
 ## [v0.3.0] — 2026-12-07
 
 ### Added

@@ -10,7 +10,7 @@ Shared base for the Localize.Inputs family of locale-aware Phoenix form-input li
 
 * **Locale resolution** — [`Localize.Inputs.Locale`](https://hexdocs.pm/localize_inputs_core/Localize.Inputs.Locale.html) validates a component's `:locale` once with `Localize.validate_locale/1`, falling back to `en` rather than raising on an unknown locale.
 
-* **UI translations** — [`Localize.Inputs.Gettext`](https://hexdocs.pm/localize_inputs_core/Localize.Inputs.Gettext.html), the MF2 Gettext backend that hosts the family's button labels, ARIA labels and picker headings.
+* **UI translations** — [`Localize.Inputs.Gettext`](https://hexdocs.pm/localize_inputs_core/Localize.Inputs.Gettext.html), the MF2 Gettext backend that hosts the family's button labels, ARIA labels and picker headings, translated into each component's `:locale` through `Localize.Inputs.Locale.with_gettext_locale/2`.
 
 * **Theme tokens** — `priv/static/localize_inputs_core.css`, the `--li-*` CSS custom properties (light and dark mode), the `.sr-only` utility and the mobile-sheet `@keyframes`, shared by every input in the family.
 

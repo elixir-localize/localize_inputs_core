@@ -9,6 +9,12 @@ if Code.ensure_loaded?(Gettext.Backend) do
     (`use Localize.Message.Sigils, backend: Localize.Inputs.Gettext`).
     The catalog lives in this package's `priv/gettext/`.
 
+    A component looks its labels up inside
+    `Localize.Inputs.Locale.with_gettext_locale/2`, so they are
+    translated into the component's `:locale` whatever Gettext
+    locale the process holds; a host need not set this backend's
+    locale.
+
     The backend is defined only when the host project depends on
     `:gettext`, and so are the sibling libraries' components,
     which need it.

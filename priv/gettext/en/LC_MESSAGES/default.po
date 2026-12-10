@@ -10,67 +10,67 @@ msgid ""
 msgstr ""
 "Language: en\n"
 
-#: localize_number_inputs/lib/localize/inputs/number/components.ex:1471
+#: localize_number_inputs/lib/localize/inputs/number/components.ex:1474
 #, elixir-autogen, icu-format
 msgid "All units"
 msgstr ""
 
-#: localize_number_inputs/lib/localize/inputs/number/components.ex:1470
+#: localize_number_inputs/lib/localize/inputs/number/components.ex:1473
 #, elixir-autogen, icu-format
 msgid "Preferred"
 msgstr ""
 
-#: localize_number_inputs/lib/localize/inputs/number/components.ex:1201
+#: localize_number_inputs/lib/localize/inputs/number/components.ex:1468
 #, elixir-autogen, icu-format
 msgid "Choose unit"
 msgstr ""
 
-#: localize_number_inputs/lib/localize/inputs/number/components.ex:1216
+#: localize_number_inputs/lib/localize/inputs/number/components.ex:1471
 #, elixir-autogen, icu-format
 msgid "Close unit picker"
 msgstr ""
 
-#: localize_number_inputs/lib/localize/inputs/number/components.ex:1210
+#: localize_number_inputs/lib/localize/inputs/number/components.ex:1470
 #, elixir-autogen, icu-format
 msgid "Filter units"
 msgstr ""
 
-#: localize_number_inputs/lib/localize/inputs/number/components.ex:1239
+#: localize_number_inputs/lib/localize/inputs/number/components.ex:1472
 #, elixir-autogen, icu-format
 msgid "No matches"
 msgstr ""
 
-#: localize_number_inputs/lib/localize/inputs/number/components.ex:1209
+#: localize_number_inputs/lib/localize/inputs/number/components.ex:1469
 #, elixir-autogen, icu-format
 msgid "Search unit name or code…"
 msgstr ""
 
-#: localize_datetime_inputs/lib/localize/inputs/date/components.ex:263 localize_datetime_inputs/lib/localize/inputs/date/components.ex:567 localize_datetime_inputs/lib/localize/inputs/date/components/date_picker_live.ex:221
+#: localize_datetime_inputs/lib/localize/inputs/date/components.ex:641
 #, elixir-autogen, icu-format
 msgid "Open calendar"
 msgstr ""
 
-#: localize_datetime_inputs/lib/localize/inputs/date/components.ex:284 localize_datetime_inputs/lib/localize/inputs/date/components/date_picker_live.ex:229
+#: localize_datetime_inputs/lib/localize/inputs/date/components.ex:642
 #, elixir-autogen, icu-format
 msgid "Choose date"
 msgstr ""
 
-#: localize_datetime_inputs/lib/localize/inputs/date/components.ex:588
+#: localize_datetime_inputs/lib/localize/inputs/date/components.ex:643
 #, elixir-autogen, icu-format
 msgid "Choose date range"
 msgstr ""
 
-#: localize_datetime_inputs/lib/localize/inputs/date/components.ex:292 localize_datetime_inputs/lib/localize/inputs/date/components.ex:592 localize_datetime_inputs/lib/localize/inputs/date/components/date_picker_live.ex:237
+#: localize_datetime_inputs/lib/localize/inputs/date/components.ex:644
 #, elixir-autogen, icu-format
 msgid "Previous month"
 msgstr ""
 
-#: localize_datetime_inputs/lib/localize/inputs/date/components.ex:299 localize_datetime_inputs/lib/localize/inputs/date/components.ex:594 localize_datetime_inputs/lib/localize/inputs/date/components/date_picker_live.ex:245
+#: localize_datetime_inputs/lib/localize/inputs/date/components.ex:645
 #, elixir-autogen, icu-format
 msgid "Next month"
 msgstr ""
 
-#: localize_datetime_inputs/lib/localize/inputs/date/components.ex:305 localize_datetime_inputs/lib/localize/inputs/date/components.ex:595 localize_datetime_inputs/lib/localize/inputs/date/components/date_picker_live.ex:252
+#: localize_datetime_inputs/lib/localize/inputs/date/components.ex:646
 #, elixir-autogen, icu-format
 msgid "Close calendar"
 msgstr ""
